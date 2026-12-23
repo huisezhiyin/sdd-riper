@@ -2,6 +2,8 @@
 
 [English](./README.md) | [简体中文](./README.zh-CN.md)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > Code is cheap. 真正昂贵的是上下文、控制和证据。
 >
 > 让模型负责推进事件，让人类负责目标、边界、权限、checkpoint、证据和验收。
@@ -194,3 +196,7 @@ MULTI / 多项目
 真正重要的是：承认模型已经可以推进事件，然后为这种主体性建立控制面。
 
 这就是 SDD-RIPER Light 的目的。
+
+## 许可证
+
+本项目的原创技能、文档和代码采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）。第三方内容保留各自的许可条款。

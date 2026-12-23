@@ -2,6 +2,8 @@
 
 [English](./README.md) | [简体中文](./README.zh-CN.md)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > Code is cheap. Context, control, and evidence are not.
 >
 > Let the model move the work forward. Let the human own goals, boundaries, permissions, checkpoints, evidence, and acceptance.
@@ -194,3 +196,7 @@ The important move is not to make AI a more obedient coding assistant.
 The important move is to accept that the model can now move the event forward, then build a control plane around that agency.
 
 That is the purpose of SDD-RIPER Light.
+
+## License
+
+The original skills, documentation and code are available under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). Third-party materials retain their own terms.
